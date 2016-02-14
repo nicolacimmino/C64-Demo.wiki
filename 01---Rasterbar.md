@@ -23,7 +23,7 @@ Clearly the solution is to write this in assembly. We will also make use of a ne
 
 As mentioned above this is oversimplfied but it serves as a clear and concise example to introduce some basic concepts we will use then in more advanced applications. Below is the complete source, have a look and try to wrap your head around first. I will below then introduce each of the relevant concepts.
 
-start   SEI             ; Prevent interrupts while we set things up
+        start   SEI             ; Prevent interrupts while we set things up
                 JSR $FF81       ; Reset VIC, clear screen
                 LDA #$01        ; Enable raster interrupt
                 STA $D01A
