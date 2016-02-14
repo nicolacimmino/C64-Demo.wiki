@@ -62,4 +62,4 @@ As mentioned above this is oversimplfied but it serves as a clear and concise ex
 
 
 
-![Screenshot](/images/01%20-%20Screenshot.png)
+![Screenshot](images/01%20-%20Screenshot.png)
