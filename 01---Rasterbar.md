@@ -62,4 +62,4 @@ As mentioned above this is oversimplfied but it serves as a clear and concise ex
 
 
 
-![](images/01 - Screenshot.png)
+![Screenshot]("images/01 - Screenshot.png")
