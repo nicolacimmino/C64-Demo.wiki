@@ -10,3 +10,8 @@ There are two registers in the VIC that control the color of the screen border a
  
 you will see that the border color changes to brown. In a similar way poking 53281 will change the window background color. This of course affects the all screen. But what if we change the value of these memory locations while the screen is being drawn? Would they affect immediately the output? Let's test!
 
+    10 POKE 53280,(PEEK(53280)+1) AND 15
+    20 GOTO 10
+
+This will loop the content of 53280 between 0 and 15 as fast as possible. If you run the above you will see the border color flickering, in a similar way to many turbo load and similar applications. This proves that changing the content of the border and background color registers while the screen is being drawn has an immediate effect on the output. You will also notice though that the color seem to randomly scatter and that not all color bars are the same,nor constant, height. This is because VIC is living its own life and drawing the screen with extremely precise timings that are required by your TV or monitor but the BASIC program has no syncronization with all this activity, so depending on many variables it will happen to change colors with slightly different timings.
+
